@@ -2,6 +2,10 @@
 
 UGSo Special adds animated SVG lines and summing nodes to ioBroker VIS 2. [German documentation](doc/de/README.md)
 
+## Requirements
+
+Node.js 22 or newer and ioBroker VIS 2.
+
 ## Installation
 
 Install **UGSo Special** through the official ioBroker Admin **Adapters** page once
@@ -26,34 +30,17 @@ welcome native-speaker review.
 
 In the editor, drag a yellow endpoint handle to snap a line to a node or another line. A line with an arrowhead cannot use that endpoint for visual docking. LineBox input and output selection controls value routing independently of docking.
 
-## Development and releases
-
-Use `npm ci` to install the locked dependencies. `npm run release:verify` builds
-the widgets and runs shared ioBroker ESLint, unit tests and package validation.
-`npm test` additionally runs the disposable ioBroker/VIS 2 browser fixture in all
-eleven languages and exports its actual object structure. It does not access an
-existing ioBroker installation.
-
-The shared ESLint and Prettier configuration comes from `@iobroker/eslint-config`.
-ESLint is installed through the shared configuration's peer dependencies.
-Dependabot checks npm and GitHub Actions monthly at staggered cron times, with
-up to 15 open requests per ecosystem. npm version updates have a seven-day
-cooldown; Node type major updates require deliberate review. Updates are tested
-and merged manually; automatic merging is intentionally disabled.
-
-Prepare the next changelog under `WORK IN PROGRESS` and provide all eleven news
-translations in `io-package.json` under the target version. Run
-`npm run release -- patch --dry --yes` to review the release plan, then
-`npm run release -- patch --yes` to create the local release commit and tag.
-`@alcalzone/release-script` with its ioBroker, license and manual-review plugins
-synchronizes package versions, changelog and news, checks license years and asks
-for a final diff review. It executes `release:verify` before committing. The configured
-`noPush` default keeps publication explicit: after review, push the commit and tag.
-The existing official ioBroker deployment action publishes only after CI passes.
+Developer and release instructions: [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Changelog
 
 <!-- Add the next release notes below this marker. -->
+### 0.1.39 (2026-11-29)
+
+- Declare Node.js 22 or newer in the package metadata.
+- Move developer and release instructions into separate English and German documents.
+- Preserve widget code, configuration and existing VIS projects.
+
 ### 0.1.38 (2026-11-25)
 
 - Correct shared ESLint dependencies, release plugins and editor schema matching.

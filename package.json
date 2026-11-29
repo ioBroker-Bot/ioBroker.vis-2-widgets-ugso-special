@@ -1,6 +1,6 @@
 {
   "name": "iobroker.vis-2-widgets-ugso-special",
-  "version": "0.1.38",
+  "version": "0.1.39",
   "description": "UGSo Special for ioBroker VIS 2",
   "scripts": {
     "build": "vite build",
@@ -45,5 +45,8 @@
     "io-package.json",
     "widgets/",
     "LICENSE"
-  ]
+  ],
+  "engines": {
+    "node": ">=22"
+  }
 }
