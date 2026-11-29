@@ -1,9 +1,9 @@
 {
   "common": {
     "name": "vis-2-widgets-ugso-special",
-    "version": "0.1.39",
+    "version": "0.1.40",
     "news": {
-      "0.1.39": {
+      "0.1.40": {
         "en": "Declare Node.js 22 or newer and move developer instructions out of the README; preserve existing widgets and projects.",
         "de": "Node.js 22 oder neuer deklarieren und Entwicklerhinweise aus der README auslagern; bestehende Widgets und Projekte erhalten.",
         "es": "Declarar Node.js 22 o posterior y trasladar las instrucciones de desarrollo fuera del README; conservar widgets y proyectos.",

@@ -10,6 +10,11 @@ ESLint wird über die Peer-Abhängigkeiten dieser Konfiguration installiert.
 Installation und exportiert deren tatsächliche Objektstruktur. Vorhandene
 ioBroker-Installationen und Projekte werden dabei nicht angefasst.
 
+Die CI verwendet dafür den stabilen ioBroker js-controller 7.2.5.
+Das ältere Testwerkzeug wählt unter Node.js 24 sonst einen Entwicklungsstand;
+die Entwicklungsstände von Controller 8 führen die erwartete Einrichtung bei
+der Installation nicht mehr aus.
+
 Dependabot prüft npm und GitHub Actions monatlich zu versetzten Cron-Zeiten,
 mit bis zu 15 offenen Vorschlägen je Bereich. Für npm-Versionsupdates gelten
 sieben Tage Wartezeit; Hauptversionen der Node-Typdefinitionen werden bewusst

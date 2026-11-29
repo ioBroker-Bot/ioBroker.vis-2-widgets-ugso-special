@@ -35,10 +35,11 @@ Developer and release instructions: [DEVELOPMENT.md](DEVELOPMENT.md).
 ## Changelog
 
 <!-- Add the next release notes below this marker. -->
-### 0.1.39 (2026-11-29)
+### 0.1.40 (2026-11-29)
 
 - Declare Node.js 22 or newer in the package metadata.
 - Move developer and release instructions into separate English and German documents.
+- Use a stable controller for CI; 0.1.39 remained unpublished after its test fixture failed with a development controller.
 - Preserve widget code, configuration and existing VIS projects.
 
 ### 0.1.38 (2026-11-25)

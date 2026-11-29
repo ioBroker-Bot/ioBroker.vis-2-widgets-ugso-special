@@ -8,6 +8,10 @@ the widgets and runs shared ioBroker ESLint, unit tests and package validation.
 eleven languages and exports its actual object structure. It does not access an
 existing ioBroker installation.
 
+CI uses the stable ioBroker js-controller 7.2.5 for this disposable fixture.
+The legacy test helper otherwise selects a development controller on Node.js 24;
+controller 8 development builds no longer perform the install-time setup it expects.
+
 The shared ESLint and Prettier configuration comes from `@iobroker/eslint-config`.
 ESLint is installed through the shared configuration's peer dependencies.
 Dependabot checks npm and GitHub Actions monthly at staggered cron times, with
